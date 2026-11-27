@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 📋 Internship Applicant Tracker
 
-First, run the development server:
+**A recruitment dashboard that pulls applications from Gmail, tracks every candidate, and sends bulk emails — in one place.**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Gmail API](https://img.shields.io/badge/Gmail_API-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
+
+### [🌐 Live Demo](https://internship-applicant-tracker.vercel.app)
+
+</div>
+
+---
+
+## 📖 About
+
+Built for an internship program that receives applications by email. Instead of digging through an inbox, the team syncs Gmail into a searchable dashboard, reviews CVs, updates each applicant's status, and replies to many candidates at once using saved templates.
+
+## ✨ Features
+
+- **Gmail sync** — imports applications and CV attachments straight from the inbox (Google OAuth)
+- **Applicant dashboard** — sortable, filterable table with status badges and a CV preview modal
+- **Live stats** — cards and charts showing totals by status
+- **Bulk email** — pick recipients, choose a template, preview and send with a progress tracker and daily-limit bar
+- **Reusable templates** — create and edit email templates
+- **Excel export** — download the applicant list as `.xlsx`
+- **Secure login** — JWT-based admin authentication
+
+## 🛠️ Tech Stack
+
+**Next.js** · **React** · **TypeScript** · **Tailwind CSS** · **Supabase** · **Gmail API**
+
+## 🚀 Getting Started
 
 ```bash
+git clone https://github.com/ismailkhan8585/internship-applicant-tracker.git
+cd internship-applicant-tracker
+npm install
+# create a .env file with your keys (see below)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Then open **http://localhost:3000**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Environment variables:** Supabase URL/keys, Google OAuth client ID/secret and a JWT secret.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The database schema is in `supabase-schema.sql`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 👨‍💻 Author
 
-## Learn More
+**Ismail Khan** — Full-Stack Developer
 
-To learn more about Next.js, take a look at the following resources:
+[![GitHub](https://img.shields.io/badge/GitHub-ismailkhan8585-181717?style=flat-square&logo=github)](https://github.com/ismailkhan8585)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+<div align="center">
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+⭐ If you like this project, consider giving it a star!
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</div>
